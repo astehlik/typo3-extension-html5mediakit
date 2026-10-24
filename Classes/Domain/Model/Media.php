@@ -91,6 +91,7 @@ class Media extends AbstractEntity
 
     public function getParentRecord(): int
     {
+        // @extensionScannerIgnoreLine
         return $this->parentRecord;
     }
 
@@ -131,6 +132,7 @@ class Media extends AbstractEntity
 
     public function setParentRecord(int $parentRecord): void
     {
+        // @extensionScannerIgnoreLine
         $this->parentRecord = $parentRecord;
     }
 
