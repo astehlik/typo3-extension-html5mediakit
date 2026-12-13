@@ -25,12 +25,9 @@ class ContentCreationCest
         $I->click('typo3-backend-new-content-element-wizard-button');
 
         $modalDialog->canSeeDialog();
-        // TYPO3 14.3.13 renders the wizard without a shadow root, see core commit 2a8a0175ca6.
-        $wizardJs = 'document.querySelector(\'typo3-backend-new-record-wizard\')';
-        $wizardButtonJs = '(' . $wizardJs . '?.shadowRoot ?? ' . $wizardJs . ')'
-            . '?.querySelector(\'button[data-identifier="default_html5mediakit_mediarenderer"]\')';
-        $I->waitForJS('return !!' . $wizardButtonJs . ';', 30);
-        $I->executeJS($wizardButtonJs . '.click()');
+        $wizardButton = 'typo3-backend-new-record-wizard button[data-identifier="default_html5mediakit_mediarenderer"]';
+        $I->waitForElement($wizardButton);
+        $I->click($wizardButton);
 
         $I->switchToContentFrame();
 
