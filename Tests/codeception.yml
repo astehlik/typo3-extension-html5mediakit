@@ -23,6 +23,7 @@ modules:
       path: /
       # scroll behaviour in main content frame somehow broke. raised window height to circumvent issue
       window_size: 1280x2500
+      log_js_errors: true
 env:
   ci:
     modules:
