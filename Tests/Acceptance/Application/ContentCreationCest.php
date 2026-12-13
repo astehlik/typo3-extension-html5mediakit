@@ -25,10 +25,10 @@ class ContentCreationCest
         $I->click('typo3-backend-new-content-element-wizard-button');
 
         $modalDialog->canSeeDialog();
-        $I->executeJS(
-            'document.querySelector(\'typo3-backend-new-record-wizard\').shadowRoot'
-            . '.querySelector(\'button[data-identifier="default_html5mediakit_mediarenderer"]\').click()',
-        );
+        $wizardButtonJs = 'document.querySelector(\'typo3-backend-new-record-wizard\')?.shadowRoot'
+            . '?.querySelector(\'button[data-identifier="default_html5mediakit_mediarenderer"]\')';
+        $I->waitForJS('return !!' . $wizardButtonJs . ';', 30);
+        $I->executeJS($wizardButtonJs . '.click()');
 
         $I->switchToContentFrame();
 
