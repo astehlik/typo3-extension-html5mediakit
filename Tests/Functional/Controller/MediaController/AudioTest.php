@@ -34,6 +34,14 @@ class AudioTest extends AbstractMediaControllerTestCase
         $this->assertSame('No audio file is available in any format.', $audioContent);
     }
 
+    public function testMediaControllerRendersAudioWithoutDescription(): void
+    {
+        $responseBody = $this->loadFixturesAndGetResponseBody('media/audio', 3);
+
+        $this->assertStringContainsString('Caption only', $responseBody);
+        $this->assertStringNotContainsString('tx-html5mediakit-media-description', $responseBody);
+    }
+
     private function assertResponseContainsFallbackLinks(string $responseBody): void
     {
         foreach ($this->formats as $extension) {
