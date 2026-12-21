@@ -128,6 +128,7 @@ return [
                 'rows' => 5,
                 'cols' => 30,
                 'enableRichtext' => true,
+                'default' => '',
             ],
         ],
         'l10n_diffsource' => [
