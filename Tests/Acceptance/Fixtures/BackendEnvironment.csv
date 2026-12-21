@@ -6,8 +6,8 @@
 "be_sessions"
 ,"ses_id","ses_iplock","ses_userid","ses_tstamp","ses_data"
 # ses_id: hash_hmac('sha256', '886526ce72b86870739cc41991144ec1', sha1('iAmInvalid' . 'core-session-backend'))
-,"9869d429fc72742a476d5073d006d45dfb732962d9c024423efafef537e1c5bd","[DISABLED]",1,1777777777,"",
-,"f4c02f70058e79a8e7b523a266d4291007deacba6b2ca2536dd72d2fbb23696a","[DISABLED]",2,1777777777,"",
+,"9869d429fc72742a476d5073d006d45dfb732962d9c024423efafef537e1c5bd","[DISABLED]",1,4102444800,"",
+,"f4c02f70058e79a8e7b523a266d4291007deacba6b2ca2536dd72d2fbb23696a","[DISABLED]",2,4102444800,"",
 "be_groups"
 ,"uid","pid","tstamp","title","tables_modify","crdate","subgroup"
 ,1,0,1452959228,"editor-group","pages",1452959228,
