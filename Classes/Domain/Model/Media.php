@@ -38,7 +38,7 @@ class Media extends AbstractEntity
     /**
      * The (Richtext) description of the media element.
      */
-    protected string $description;
+    protected string $description = '';
 
     protected int $parentRecord;
 

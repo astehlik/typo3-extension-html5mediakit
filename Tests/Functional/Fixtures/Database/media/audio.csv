@@ -2,15 +2,19 @@ pages,,,
 ,uid,pid,title
 ,1,0,Page with audio
 ,2,1,Page with empty audio
+,3,1,Page with audio without description
 tt_content,,,,,,,
 ,uid,pid,header,CType,deleted,t3ver_oid,t3ver_wsid
 ,1,1,Audio content,html5mediakit_mediarenderer,0,0,0
 ,2,2,Audio content without files,html5mediakit_mediarenderer,0,0,0
+,3,3,Audio content without description,html5mediakit_mediarenderer,0,0,0
 tx_html5mediakit_domain_model_media,,,,,,,,,
 ,uid,pid,content_element,type,caption,description,mp3,ogg,deleted
 ,1,1,1,audio,Testcaption,Testdescription,1,1,0
 ,2,2,2,audio,,,0,0,0
+,3,3,3,audio,Caption only,\NULL,1,0,0
 sys_file_reference,,,,,,,,
 ,uid,pid,uid_local,uid_foreign,tablenames,fieldname,l10n_diffsource
 ,1,0,1,1,tx_html5mediakit_domain_model_media,mp3,
 ,2,0,2,1,tx_html5mediakit_domain_model_media,ogg,
+,3,0,1,3,tx_html5mediakit_domain_model_media,mp3,
