@@ -42,6 +42,19 @@
 			"typo3/cms-composer-installers": true
 		},
 		"bin-dir": ".Build/bin",
+		"policy": {
+			"advisories": {
+				"ignore": [
+					"enshrined/svg-sanitize",
+					"typo3/cms-backend",
+					"typo3/cms-core",
+					"typo3/cms-extbase",
+					"typo3/cms-filelist",
+					"typo3/cms-frontend",
+					"typo3/cms-install"
+				]
+			}
+		},
 		"vendor-dir": ".Build/vendor"
 	},
 	"extra": {
