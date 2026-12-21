@@ -25,15 +25,11 @@ class MediaType extends Enumeration
 {
     /**
      * Media type "audio" for MP3 / OGG files.
-     *
-     * @const
      */
     public const AUDIO = 'audio';
 
     /**
      * Media type "video" for MP4 / OGV files.
-     *
-     * @const
      */
     public const VIDEO = 'video';
 }
